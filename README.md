@@ -6,9 +6,11 @@ A simple and convenient Tampermonkey script for use with the Shenzhen University
 
 ## 功能
 
-OJ上的题不会写？当然是去问AI啦。
+OJ 上的题不会写？当然是去问AI啦。
+
 先复制题目，然后是输入样例、输出样例，再排版一下，发给AI？
-该油猴脚本可以帮助你复制深圳大学OJ上的题目和样例，简化步骤。
+
+该油猴脚本可以帮助你复制深圳大学 OJ 上的题目和样例，简化步骤。
 
 ## 使用方式
 
