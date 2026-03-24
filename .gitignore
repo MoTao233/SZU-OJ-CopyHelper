@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Documents
+IMPLEMENTATION_PLAN.md
+GITHUB_入门与规范.md
+
+# Other
+.edge-profile/
